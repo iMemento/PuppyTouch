@@ -15,3 +15,8 @@ The code is not extensive, and a lot of time was spent on art. I used to love dr
 
 https://user-images.githubusercontent.com/1984219/222917566-96718999-a7d4-4721-bd18-7cefce216844.mp4
 
+## License
+
+PuppyTouch’s original code and artwork are licensed under [MITNC-1.0](LICENSE).
+Third-party components, including [cocos2d-x](cocos2d/licenses/) and the
+[gesture recognizer](Classes/GestureRecognizer/), retain their original terms.
