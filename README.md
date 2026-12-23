@@ -1,4 +1,7 @@
 # PuppyTouch
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 * A pixel-style game that uses handwriting recognition to eliminate falling animals for points.         
 
 * This game was created by me when I first graduated from college.          
